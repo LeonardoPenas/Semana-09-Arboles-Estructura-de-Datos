@@ -1,0 +1,10 @@
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\bin\Debug\Semana_9_EstrucDatos_5173.exe.config
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\bin\Debug\Semana_9_EstrucDatos_5173.exe
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\bin\Debug\Semana_9_EstrucDatos_5173.pdb
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\bin\Debug\Clases.dll
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\bin\Debug\Clases.pdb
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\obj\Debug\Semana_9_EstrucDatos_5173.csproj.AssemblyReference.cache
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\obj\Debug\Semana_9_EstrucDatos_5173.csproj.CoreCompileInputs.cache
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\obj\Debug\Semana_9.2F160E70.Up2Date
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\obj\Debug\Semana_9_EstrucDatos_5173.exe
+C:\Users\UCC20316\source\repos\Ejecucion\Semana_9_EstrucDatos_5173\obj\Debug\Semana_9_EstrucDatos_5173.pdb
